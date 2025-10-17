@@ -34,3 +34,10 @@ Arquitetura **MVVM**. Persistência no **Cloud Firestore**.
 - **ViewModel**: `ItemListViewModel`, `NewItemViewModel`
 - **View**: `ItemListPage`, `NewItemPage`, `ItemDetailPage`
 
+
+## Sites e Apps Similares
+- `MissingX — software e portal de lost & found usado por aeroportos, hotéis e locais públicos; permite cadastrar itens achados e procurar por itens perdidos (tem site e app para parceiros). Bom quando perdeu algo em transporte/infraestrutura pública. 
+- LostAndFound.com — site para publicar itens perdidos/encontrados e criar alertas. 
+- LostFoundApp / Lost Property App — soluções comerciais com funcionalidades como reconhecimento de imagem e gerenciamento corporativo.`
+
+
