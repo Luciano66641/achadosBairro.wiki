@@ -25,9 +25,8 @@ Arquitetura **MVVM**. Persistência no **Cloud Firestore**.
 
 ## Estrutura
 
-![Estrutura em formato de Img](
 <img width="1063" height="367" alt="estrutura" src="https://github.com/user-attachments/assets/8c136884-6a33-4ef6-8537-195093cc3bc7" />
-url)
+
 
 ## Arquitetura **MVVM**:
 - **Model**: `Item`
