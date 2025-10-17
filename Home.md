@@ -25,22 +25,9 @@ Arquitetura **MVVM**. Persistência no **Cloud Firestore**.
 
 ## Estrutura
 
-lib/
-├─ main.dart
-├─ app_router.dart
-└─ features/
-└─ items/
-├─ domain/
-│ └─ item.dart
-├─ data/
-│ ├─ item_repository.dart # contrato
-│ └─ firebase_item_repository.dart # Firestore (sem foto)
-└─ presentation/
-├─ item_list_viewmodel.dart # lista + distância
-├─ new_item_viewmodel.dart # criar item + obter GPS
-├─ item_list_page.dart # Home/Lista
-├─ new_item_page.dart # Novo Item
-└─ item_detail_page.dart # Detalhes + Abrir no Maps
+![Estrutura em formato de Img](
+<img width="1063" height="367" alt="estrutura" src="https://github.com/user-attachments/assets/8c136884-6a33-4ef6-8537-195093cc3bc7" />
+url)
 
 ## Arquitetura **MVVM**:
 - **Model**: `Item`
