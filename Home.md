@@ -26,22 +26,21 @@ Arquitetura **MVVM**. Persistência no **Cloud Firestore**.
 ## Estrutura
 
 lib/
-├─ main.dart     # boot do app, dispara o carregamento da lista / exibe, tem o estado e a lógica da tela, busca/salva dados - MvvM.
-├─ app_router.dart                           # configuração das rotas das páginas do app
-├─ firebase_options.dart                     # configuração para conectar com firebase
+├─ main.dart
+├─ app_router.dart
 └─ features/
-   └─ items/
-      ├─ data/
-      │ ├─ item_repository.dart              # salvamento no localStorange primeira versão antes de implementar o código com firebase
-      │ └─ firebase_item_repository.dart     # Firestore salvando dados no banco
-      ├─ domain/
-      │ └─ item.dart                         # classe da estrutura dos itens
-      └─ presentation/
-         ├─ item_list_viewmodel.dart         # lista + distância
-         ├─ new_item_viewmodel.dart          # criar item e pega a localização do GPS automatico
-         ├─ item_list_page.dart              # Home/Lista
-         ├─ new_item_page.dart               # Novo Item
-         └─ item_detail_page.dart            # Detalhes do item e possibilidade de abrir no Maps a localização
+└─ items/
+├─ domain/
+│ └─ item.dart
+├─ data/
+│ ├─ item_repository.dart # contrato
+│ └─ firebase_item_repository.dart # Firestore (sem foto)
+└─ presentation/
+├─ item_list_viewmodel.dart # lista + distância
+├─ new_item_viewmodel.dart # criar item + obter GPS
+├─ item_list_page.dart # Home/Lista
+├─ new_item_page.dart # Novo Item
+└─ item_detail_page.dart # Detalhes + Abrir no Maps
 
 ## Arquitetura **MVVM**:
 - **Model**: `Item`
