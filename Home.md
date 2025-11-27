@@ -29,11 +29,10 @@ Arquitetura **MVVM**. Persistência no **Cloud Firestore**.
 
 
 ## Arquitetura **MVVM**:
-- **Model**: `Item`
-- **Repository**: `ItemRepository` (abstração) + `FirebaseItemRepository`
-- **ViewModel**: `ItemListViewModel`, `NewItemViewModel`
-- **View**: `ItemListPage`, `NewItemPage`, `ItemDetailPage`
-
+Model: Item, AppUser
+Repository: ItemRepository, FirebaseItemRepository, AuthRepository
+ViewModel: ItemListViewModel, NewItemViewModel, ItemCommentsViewModel, LoginViewModel, SignupViewModel, ProfileEditViewModel
+View: ItemListPage, NewItemPage, ItemDetailPage, LocationPickerPage, AuthGate, LoginPage, SignupPage, ProfilePage, ProfileEditPage
 
 ## Sites e Apps Similares
 - MissingX — software e portal de lost & found usado por aeroportos, hotéis e locais públicos; permite cadastrar itens achados e procurar por itens perdidos (tem site e app para parceiros). Bom quando perdeu algo em transporte/infraestrutura pública. 
