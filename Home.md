@@ -25,7 +25,7 @@ Arquitetura **MVVM**. Persistência no **Cloud Firestore**.
 
 ## Estrutura
 
-<img width="1063" height="367" alt="estrutura" src="https://github.com/user-attachments/assets/8c136884-6a33-4ef6-8537-195093cc3bc7" />
+<img width="454" height="845" alt="image" src="https://github.com/user-attachments/assets/59da5b08-a9ae-40ad-9c50-57aaf2eb10b4" />
 
 
 ## Arquitetura **MVVM**:
